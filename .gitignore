@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Sensitive / runtime files
+config.ini
+*.key
+*.pem
+*.db
+*.db-shm
+*.db-wal
+*.log
+sent_emails.log
+uhuru_sent_*.csv
+recipients.csv
+
+# Uploads & user data
+uploads/
+static/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
